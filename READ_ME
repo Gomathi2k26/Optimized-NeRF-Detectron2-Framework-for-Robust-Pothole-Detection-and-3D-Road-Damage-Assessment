@@ -1,0 +1,29 @@
+IntrusionVision Transformer-Driven Road Damage Forecasting Using Wasserstein Generative Adversarial Networks under Diverse Environmental Factors
+
+Road Damage Images
+
+Dataset link:
+https://www.kaggle.com/datasets/lorenzoarcioni/road-damage-dataset-potholes-cracks-and-manholes?
+
+Environmental Factors
+
+Dataset link:
+https://www.kaggle.com/datasets/berkeleyearth/climate-change-earth-surface-temperature-data?
+
+SOFTWARE USED- PyCharm 2024.1.4(Community Edition)
+               Python-3.12.4
+
+STEPS TO RUN THE CODE
+
+1. Open PyCharm.
+
+2. Copy the file path of "FINAL_CODE" and paste it in the PYTHON folder path tab and press ENTER.
+
+3. In current folder section, all the files will be displayed.
+
+4. Open 'proposed_code.py' and run the code. View the  results in the command window.
+
+6.  To view the overall comparison results.
+
+           ** Open 'run_results.py' and run the code.
+           ** The corresponding comparison results will be displayed.
